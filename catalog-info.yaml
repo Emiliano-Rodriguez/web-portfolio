@@ -1,0 +1,19 @@
+# Backstage catalog entry. Backstage's GitHub discovery reads this file from the
+# default branch; the system and owner it names are defined in the portal.
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: web-portfolio
+  title: Web Portfolio
+  description: Personal portfolio site built with React (home, about and projects pages).
+  tags: [react, javascript, website]
+  annotations:
+    github.com/project-slug: Emiliano-Rodriguez/web-portfolio
+  links:
+    - url: https://github.com/Emiliano-Rodriguez/web-portfolio
+      title: Repository
+spec:
+  type: website
+  lifecycle: production
+  owner: group:digital-twin-team
+  system: robotics-twin-platform
